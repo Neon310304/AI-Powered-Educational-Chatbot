@@ -1,0 +1,11 @@
+openai
+keras
+tensorflow
+numpy
+pandas
+flask
+Flask-CORS
+gunicorn
+SpeechRecognition
+pyttsx3
+scikit-learn
